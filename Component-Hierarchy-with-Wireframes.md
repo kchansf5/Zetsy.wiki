@@ -18,6 +18,8 @@
 ## Homepage
 * `ProductIndexContainer` + `ProductIndex`
 
+![](file:///Users/Ken/Downloads/etsy_clone_wireframes.html)
+
 ## Products
 * `ProductIndexContainer` + `ProductIndex`
 
