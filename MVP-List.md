@@ -1,4 +1,4 @@
-**# MVP List**
+**MVP List**
 
 Etsy is an e-commerce website focused on handmade or vintage items and supplies, as well as unique factory-manufactured items.
 
