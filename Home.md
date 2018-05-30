@@ -1,4 +1,4 @@
-Welcome to the etsy_clone wiki!
+Welcome to the Etsy_clone wiki!
 
 # Etsy_clone Design Documents
 
