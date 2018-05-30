@@ -18,6 +18,8 @@
 ## Homepage
 * `ProductIndexContainer` + `ProductIndex`
 
+![](https://postimg.cc/image/smqqk1g8t/)
+
 ## Products
 * `ProductIndexContainer` + `ProductIndex`
 
