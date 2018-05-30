@@ -4,4 +4,4 @@ Welcome to the etsy_clone wiki!
 * Database Schema
 * Routes
 * Sample State
-* Component Hierarchy with Wireframes
+* [Component Hierarchy with Wireframes](https://github.com/kchansf5/etsy_clone/wiki/Component-Hierarchy-with-Wireframes)
