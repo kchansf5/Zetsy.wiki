@@ -18,7 +18,7 @@
 ## Homepage
 * `ProductIndexContainer` + `ProductIndex`
 
-![](file:///Users/Ken/Downloads/etsy_clone_wireframes.html)
+![homepage](etsy_clone/wireframes/etsy_clone_homepage.png)
 
 ## Products
 * `ProductIndexContainer` + `ProductIndex`
