@@ -25,6 +25,7 @@ image_url | string | not null
 id | integer | not null, primary key, unique
 user_id | integer | not null, indexed, foreign key
 product_id | integer | not null, indexed, foreign key | string | not null, indexed, unique
+quantity | integer | not null
 
 
 
