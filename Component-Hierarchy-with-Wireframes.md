@@ -15,10 +15,13 @@
 
 **Note:** All other components are rendered inside of MainPage
 
+![](https://github.com/kchansf5/etsy_clone/blob/master/wireframes/etsy_clone_homepage.png)
+
 ## Homepage
 * `ProductIndexContainer` + `ProductIndex`
 
-![](https://github.com/kchansf5/etsy_clone/blob/master/wireframes/etsy_clone_homepage.png)
+
+![](https://github.com/kchansf5/etsy_clone/blob/master/wireframes/search-02.png)
 
 ## Products
 * `ProductIndexContainer` + `ProductIndex`
