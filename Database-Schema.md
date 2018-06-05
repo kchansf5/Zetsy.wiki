@@ -45,7 +45,7 @@ updated_at | datetime | not null
 * `product_id` references `Product`
 * `user_id` references `User`
 
-## **Comments/Reviews**
+## **Reviews**
 
 | Column        | Data Type     | Details       |  
 | ------------- | ------------- | ------------- |
