@@ -19,7 +19,7 @@
        imageUrl: "chair-url",
     }
    },
-   images {
+   images: {
      1: {
        id: 1,
        productId: 1,
@@ -35,8 +35,8 @@
      1: {
        id: 1,
        username: "user1"
-    },
-    2: {
+     },
+     2: {
        id: 2,
        username: "user2"
     }
@@ -52,6 +52,8 @@
         productId: 25,
         quantity: 3
      }
+   }
+   reviews: {
    }
   },
   ui: {
