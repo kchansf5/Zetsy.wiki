@@ -1,9 +1,13 @@
 # **Etsy Clone Routes**
+## **HTML**
+
+* `GET /` StaticPagesController#root
+
 ## **Frontend Routes**
 
 * `/home` - website homepage
 * `/login`
-* `/sign-up`
+* `/signup`
 * `/users/:userId` - user profile page
 * `/products` - products index page
 * `/product/:productId` - product show page
@@ -30,3 +34,13 @@
 ## **`Shopping Cart`**
 
 * `GET /api/shoppingCart` - shopping cart info
+
+## **`Reviews`**
+
+* `POST /api/products/:product_id/reviews` - create a review
+* `PATCH /api/reviews/:id` - edit a review
+* `DELETE /api/reviews/:id` - delete a review
+
+## **`Search`**
+
+* `GET /api/search` - shows search results
