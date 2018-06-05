@@ -54,6 +54,20 @@
      }
    }
    reviews: {
+     16: {
+       id: 9,
+       userId: 2,
+       productId: 8,
+       rating: 4,
+       comment: "pretty good product. like the color lots."
+     }
+     19: {
+       id: 5,
+       userId: 3,
+       productId: 18,
+       rating: 3,
+       comment: "this item is just okay."
+     }
    }
   },
   ui: {
@@ -63,6 +77,6 @@
     signIn: ["Invalid username/password combination"],
     register: ["Username cannot be blank", "Password must be at least 6 characters", "Email cannot be blank"],
   },
-  session: {id: 11}
+  session: { currentUserId: 11 }
 }
 ```
