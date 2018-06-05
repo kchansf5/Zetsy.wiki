@@ -10,7 +10,7 @@
 * `/signup`
 * `/users/:userId` - user profile page
 * `/products` - products index page
-* `/product/:productId` - product show page
+* `/products/:productId` - product show page
 * `/cart` - shopping cart 
 
 ## **API EndPoints**
@@ -33,7 +33,7 @@
 
 ## **`Shopping Cart`**
 
-* `GET /api/shoppingCart` - shopping cart info
+* `GET /api/shopping_cart` - shopping cart info
 
 ## **`Reviews`**
 
