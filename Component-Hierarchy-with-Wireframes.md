@@ -15,33 +15,27 @@
 
 **Note:** All other components are rendered inside of MainPage
 
-![](https://github.com/kchansf5/etsy_clone/blob/master/wireframes/etsy_clone_homepage.png)
 
 ## Homepage
 * `ProductIndexContainer` + `ProductIndex`
 
+![homepage](https://github.com/kchansf5/etsy_clone/blob/master/wireframes/homepage-01.png)
+![search](https://github.com/kchansf5/etsy_clone/blob/master/wireframes/search-02.png)
 
-![](https://github.com/kchansf5/etsy_clone/blob/master/wireframes/search-02.png)
 
 ## Products
 * `ProductIndexContainer` + `ProductIndex`
-
-![](https://github.com/kchansf5/etsy_clone/blob/master/wireframes/products.png)
-![](https://github.com/kchansf5/etsy_clone/blob/master/wireframes/single_product.png)
-
+![product_index](https://github.com/kchansf5/etsy_clone/blob/master/wireframes/product_index-03.png)
+![product_show](https://github.com/kchansf5/etsy_clone/blob/master/wireframes/product_show-04.png)
+![reviews](https://github.com/kchansf5/etsy_clone/blob/master/wireframes/reviews-05.png)
 ## Session
 * `SessionFormContainer` + `SessionForm`
-
-![](https://github.com/kchansf5/etsy_clone/blob/master/wireframes/session.png)
-
+![signup](https://github.com/kchansf5/etsy_clone/blob/master/wireframes/signup-06.png)
+![signin](https://github.com/kchansf5/etsy_clone/blob/master/wireframes/signin-07.png)
 ## Shopping Cart
 * `ShoppingCartContainer` + `ShoppingCartForm`
-
-![](https://github.com/kchansf5/etsy_clone/blob/master/wireframes/shopping_cart.png)
+![cart](https://github.com/kchansf5/etsy_clone/blob/master/wireframes/cart-08.png)
 
 ## User Profile
 * `ProductIndexContainer` + `ProductIndex`
-
-![](https://github.com/kchansf5/etsy_clone/blob/master/wireframes/user.png)
-
 
